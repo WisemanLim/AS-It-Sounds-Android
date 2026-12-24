@@ -50,6 +50,10 @@ $RECYCLE.BIN/
 build/
 local.properties
 captures/
+*.aab
+*.apk
+# Android Studio "Generate Signed Bundle/APK" output (app/<flavor>/release/)
+app/*/release/
 *.hprof
 lint/
 .lint/
